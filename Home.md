@@ -1,1 +1,5 @@
-Welcome to the FastAPI-AI_vs_User wiki!
+# 制作記録
+Part.1 設計と基本的な応答の実装
+Part.2 ダミーデータから本番データへ
+Part.3 AIモデルの構築
+Part.4 拡張も考慮したリファクタリング
